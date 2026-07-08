@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Augmented Delivery - Caso FastCredit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <div class="brand">
+                    <h1>AI Native Methodology</h1>
+                    <span class="badge">AI-Augmented Delivery</span>
+                </div>
+                <nav>
+                    <ul class="nav-steps">
+                        <li class="nav-item active" data-tab="tab-intent">
+                            <span class="step-num">1</span>
+                            <span>Business Intent</span>
+                        </li>
+                        <li class="nav-item" data-tab="tab-const">
+                            <span class="step-num">2</span>
+                            <span>Constitución</span>
+                        </li>
+                        <li class="nav-item" data-tab="tab-context">
+                            <span class="step-num">3</span>
+                            <span>Context Engineering</span>
+                        </li>
+                        <li class="nav-item" data-tab="tab-orch">
+                            <span class="step-num">4</span>
+                            <span>Work Orchestration</span>
+                        </li>
+                        <li class="nav-item" data-tab="tab-prod">
+                            <span class="step-num">5</span>
+                            <span>AI Production</span>
+                        </li>
+                        <li class="nav-item" data-tab="tab-val">
+                            <span class="step-num">6</span>
+                            <span>Validation & Governance</span>
+                        </li>
+                        <li class="nav-item" data-tab="tab-trace">
+                            <span class="step-num">7</span>
+                            <span>Traceability & Memory</span>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="sidebar-footer">
+                <p>Auditoría del Proyecto MVA</p>
+                <p style="margin-top: 4px; font-weight: 600;">Caso de Estudio: FastCredit</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Panel -->
+        <main class="main-panel">
+            <header class="header">
+                <h2>1. Business Intent</h2>
+                <div class="case-info">
+                    Proyecto: <span>FastCredit</span>
+                </div>
+            </header>
+
+            <div class="content-body">
+                <!-- Step 1: Business Intent -->
+                <div class="tab-pane active" id="tab-intent">
+                    <div class="grid-2">
+                        <div class="card">
+                            <h3 class="card-title">Business Intent (Intención de Negocio)</h3>
+                            <p class="card-description">En esta fase, la intención del negocio se traduce en un objetivo estructurado, restricciones y métricas medibles a través del <strong>Spec Canvas</strong>, para la posterior aprobación del Sponsor.</p>
+                            <div style="display: flex; flex-direction: column; gap: 16px;">
+                                <div>
+                                    <h4 style="font-size: 0.95rem; color: var(--color-primary); margin-bottom: 4px;">Objetivo del Proyecto</h4>
+                                    <p style="font-size: 0.9rem; color: var(--text-muted);">Reducir el tiempo de aprobación de créditos de consumo para clientes pre-aprobados de 48 horas a menos de 10 minutos de forma digital y segura, bajando la tasa de abandono en el embudo del 42% a menos del 15%.</p>
+                                </div>
+                                <div>
+                                    <h4 style="font-size: 0.95rem; color: var(--color-primary); margin-bottom: 4px;">Sponsor del Proyecto</h4>
+                                    <p style="font-size: 0.9rem; color: var(--text-muted);">Sofia Valenzuela (Director de Productos de Consumo)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="preview-container">
+                            <div class="preview-header">
+                                <div class="dots"><span></span><span></span><span></span></div>
+                                <span>02_spec_canvas_ejemplo.md</span>
+                            </div>
+                            <pre class="preview-body"># Spec Canvas - FastCredit
+
+## 1. Información General
+* Sponsor: Sofia Valenzuela
+* Estado: Aprobado
+
+## 2. Objetivo de Negocio
+Implementar una plataforma digital que permita a clientes pre-aprobados obtener la aprobación de su crédito en menos de 10 minutos.
+
+## 3. Alcance de la Solución
+* In-Scope: Lector PDF de ingresos, motor de decisión y API de respuesta.
+* Out-of-Scope: Desembolso real de fondos.
+
+## 4. Restricciones
+* Plazo: 6 semanas para campaña de fin de año.
+* Cumplimiento estricto de Ley de Protección de Datos Personales.
+
+## 5. Métricas de Éxito
+* Tasa de abandono: 42% -> &lt; 15%
+* Tiempo aprobación: 48h -> &lt; 10min</pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Constitución -->
+                <div class="tab-pane" id="tab-const">
+                    <div class="grid-2">
+                        <div class="card">
+                            <h3 class="card-title">Constitución de Gobierno Humano-IA</h3>
+                            <p class="card-description">Documento vinculante que establece las reglas del juego de colaboración. Define agentes autorizados del Marketplace, branching (Trunk-Based), pipelines DevSecOps y las directrices de la ventana de contexto.</p>
+                            <div style="display: flex; flex-direction: column; gap: 12px; font-size: 0.9rem;">
+                                <p><strong>Agentes en Acción:</strong> Node-Codegen-Agent (AG-01) y Cucumber-QA-Agent (AG-02).</p>
+                                <p><strong>Guardrails Locales:</strong> Pre-commits de Git vía Husky corriendo ESLint y Prettier obligatoriamente antes de cada commit de la IA.</p>
+                                <p><strong>Loop de Iteración Corta:</strong> 3 a 5 iteraciones por tarea. Si supera las 10, se detiene para revisar contexto.</p>
+                            </div>
+                        </div>
+                        <div class="preview-container">
+                            <div class="preview-header">
+                                <div class="dots"><span></span><span></span><span></span></div>
+                                <span>01_constitucion_ejemplo.md</span>
+                            </div>
+                            <pre class="preview-body"># Constitución - Gobierno Humano-IA
+
+## 1. Equipo de Agentes
+* AG-01: Node-Codegen-Agent (Codificación Express)
+* AG-02: Cucumber-QA-Agent (Pruebas BDD)
+
+## 2. Reglas del Proceso
+* Branching: Trunk-Based Development.
+* Git branch name: feature/SDU-FAST-XXX.
+* Pipeline Local: Husky pre-commit (prettier, eslint, jest).
+* Pipeline Remoto: SonarQube SAST (Cero fallas críticas) y SCA check (MIT/Apache 2.0 licencias).
+* Ventana de Contexto: Límite de 3-5 iteraciones locales. Máximo 10.</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 3: Context Engineering -->
+                <div class="tab-pane" id="tab-context">
+                    <div class="grid-2">
+                        <div class="card">
+                            <h3 class="card-title">Context Engineering</h3>
+                            <p class="card-description">Traduce el Business Intent en contexto técnico y guardrails inyectables. Da origen al <strong>Spec Package</strong> (especificación lógica viva) y al <strong>Context Package</strong> (arquitectura, dependencias, base de datos y seguridad).</p>
+                            
+                            <h4 style="font-size: 0.95rem; color: var(--color-primary); margin-bottom: 8px;">Diagrama de Arquitectura (Mermaid)</h4>
+                            <div style="background-color: hsl(220, 25%, 6%); padding: 16px; border-radius: 8px; border: 1px solid var(--border-color); font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-main); margin-bottom: 16px;">
+                                graph TD<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;Client[Carga PDF] --> API[Express Router]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;API --> PDF[Lector PDF / pdf-parse]<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;API --> DB[(PostgreSQL Aurora)]
+                            </div>
+                            
+                            <div style="display: flex; flex-direction: column; gap: 8px;">
+                                <h4 style="font-size: 0.95rem; color: var(--color-primary); margin-bottom: 4px;">Guardrails del Contexto</h4>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);">Consultas SQL parametrizadas mandatorias (evitar SQL Injection), validación de MIME-type (application/pdf) y encriptación AES-256 de campos de ingresos.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="preview-container">
+                            <div class="preview-header">
+                                <div class="dots"><span></span><span></span><span></span></div>
+                                <div style="display: flex; gap: 12px;">
+                                    <span id="btn-show-spec" style="cursor: pointer; color: var(--text-muted); transition: var(--transition);">03_spec_package_ejemplo.md</span>
+                                    <span style="color: var(--border-color);">|</span>
+                                    <span id="btn-show-context" style="cursor: pointer; color: var(--color-primary); font-weight: 600; transition: var(--transition);">04_context_package_ejemplo.md</span>
+                                </div>
+                            </div>
+                            <pre class="preview-body" id="preview-context-body"># Context Package (Diseño Técnico) - FastCredit
+
+## 1. Stack Tecnológico & Dependencias
+* Runtime: Node.js v18 (LTS)
+* Framework: Express v4.18.2
+* Base de Datos: PostgreSQL v15 (AWS Aurora)
+* Librería de parsing: pdf-parse ^1.1.1
+* Cliente Postgres: pg-promise ^11.5.0
+
+## 2. Modelo de Datos (Tabla solicitudes_credito)
+* id: UUID (PK)
+* cliente_id: VARCHAR(20) (Unique)
+* boleta_pdf_url: VARCHAR(255)
+* monto_solicitado: NUMERIC(10,2)
+* ingreso_extraido: NUMERIC(10,2)
+* score_buro: INTEGER
+* estado_solicitud: VARCHAR(30) ('APROBADO', 'RECHAZADO', 'PENDIENTE_BURO')
+
+## 3. Guardrails de Seguridad y Cumplimiento
+* Validar MIME-type: estrictamente application/pdf.
+* Encriptación AES-256 en reposo para campos financieros sensibles.
+* Uso obligatorio de queries parametrizadas (evitar SQL Injection).
+* Bloqueo de librerías GPL-3.0 en escaneos SCA de dependencias.</pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Work Orchestration -->
+                <div class="tab-pane" id="tab-orch">
+                    <div class="grid-2">
+                        <div class="card">
+                            <h3 class="card-title">Work Orchestration (SDUs & Tasks)</h3>
+                            <p class="card-description">El backlog se desacopla en unidades mínimas de trabajo independientes (<strong>SDUs</strong>) con criterios funcionales claros en sintaxis <strong>Gherkin</strong>. A su vez, se genera la secuencia de <strong>Tasks</strong> en 3 horizontes para la IA.</p>
+                            
+                            <div style="display: flex; flex-direction: column; gap: 16px;">
+                                <div>
+                                    <p style="font-size: 0.9rem; margin-bottom: 8px;"><strong>Unidad de Trabajo:</strong> `SDU-FAST-001` (Extractor de ingresos desde PDFs)</p>
+                                </div>
+                                
+                                <div style="display: flex; flex-direction: column; gap: 12px;">
+                                    <h4 style="font-size: 0.95rem; color: var(--color-primary); margin-bottom: 4px;">Roadmap Técnico (Tasks Markdown)</h4>
+                                    
+                                    <!-- Horizon 1 -->
+                                    <div style="background-color: hsla(220, 15%, 20%, 0.3); border: 1px solid var(--border-color); padding: 12px; border-radius: 8px; font-family: var(--font-mono); font-size: 0.8rem;">
+                                        <span style="font-size: 0.75rem; font-weight: 700; color: var(--color-secondary); text-transform: uppercase; font-family: var(--font-sans); display: block; margin-bottom: 6px;">Horizonte 1: Configuraciones (DevOps)</span>
+                                        <div style="color: var(--text-muted); display: flex; flex-direction: column; gap: 4px;">
+                                            <div>- <code style="color: var(--color-success); font-weight: bold;">[x]</code> <strong>TSK-FAST-CFG-01:</strong> Scaffold Express y package.json</div>
+                                            <div>- <code style="color: var(--color-success); font-weight: bold;">[x]</code> <strong>TSK-FAST-CFG-02:</strong> Git pre-commits Husky locales</div>
+                                            <div>- <code style="color: var(--color-success); font-weight: bold;">[x]</code> <strong>TSK-FAST-CFG-03:</strong> Workflow CI/CD central YAML</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Horizon 2 -->
+                                    <div style="background-color: hsla(220, 15%, 20%, 0.3); border: 1px solid var(--border-color); padding: 12px; border-radius: 8px; font-family: var(--font-mono); font-size: 0.8rem;">
+                                        <span style="font-size: 0.75rem; font-weight: 700; color: var(--color-secondary); text-transform: uppercase; font-family: var(--font-sans); display: block; margin-bottom: 6px;">Horizonte 2: Fundamentos (Arquitectura)</span>
+                                        <div style="color: var(--text-muted); display: flex; flex-direction: column; gap: 4px;">
+                                            <div>- <code style="color: var(--color-success); font-weight: bold;">[x]</code> <strong>TSK-FAST-FND-01:</strong> Migración SQL Postgres solicitudes</div>
+                                            <div>- <code style="color: var(--color-success); font-weight: bold;">[x]</code> <strong>TSK-FAST-FND-02:</strong> Contrato docs/swagger.yaml</div>
+                                            <div>- <code style="color: var(--color-success); font-weight: bold;">[x]</code> <strong>TSK-FAST-FND-03:</strong> Conector SOAP Equifax dummy</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Horizon 3 -->
+                                    <div style="background-color: hsla(220, 15%, 20%, 0.3); border: 1px solid var(--border-color); padding: 12px; border-radius: 8px; font-family: var(--font-mono); font-size: 0.8rem;">
+                                        <span style="font-size: 0.75rem; font-weight: 700; color: var(--color-secondary); text-transform: uppercase; font-family: var(--font-sans); display: block; margin-bottom: 6px;">Horizonte 3: Detalle por HU (Lógica)</span>
+                                        <div style="color: var(--text-main); display: flex; flex-direction: column; gap: 4px;">
+                                            <div>- <code style="color: var(--color-warning); font-weight: bold;">[/]</code> <strong>TSK-FAST-HU-01-01:</strong> Parser de ingresos pdfService.js</div>
+                                            <div>- <code style="color: var(--color-warning); font-weight: bold;">[/]</code> <strong>TSK-FAST-HU-01-02:</strong> Pruebas unitarias Jest (TDD)</div>
+                                            <div>- <code style="color: var(--text-muted);">[ ]</code> <strong>TSK-FAST-HU-01-03:</strong> Endpoint Express /cargar-boleta</div>
+                                            <div>- <code style="color: var(--text-muted);">[ ]</code> <strong>TSK-FAST-HU-01-04:</strong> Steps Cucumber BDD en js</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="preview-container">
+                            <div class="preview-header">
+                                <div class="dots"><span></span><span></span><span></span></div>
+                                <div style="display: flex; gap: 12px;">
+                                    <span id="btn-show-sdu" style="cursor: pointer; color: var(--color-primary); font-weight: 600; transition: var(--transition);">05_sdus_ejemplo.md</span>
+                                    <span style="color: var(--border-color);">|</span>
+                                    <span id="btn-show-tasks" style="cursor: pointer; color: var(--text-muted); transition: var(--transition);">06_tasks_ejemplo.md</span>
+                                </div>
+                            </div>
+                            <pre class="preview-body" id="preview-orch-body"># SDU-FAST-001 - Lector de PDF Gherkin
+
+## 1. Criterios de Aceptación (Gherkin)
+Característica: Extracción de ingresos desde PDF
+
+  Escenario: Extracción exitosa de ingresos
+    Dado que el cliente inicia la solicitud "FastCredit"
+    Y carga un archivo PDF titulado "boleta_pago_valida.pdf"
+    Cuando el microservicio analiza el texto
+    Entonces el sistema debe extraer el valor "1850.00"
+    Y el estado del pago debe actualizarse a "PENDIENTE_BURO"
+
+  Escenario: Carga de archivo no válido
+    Dado que el cliente inicia la solicitud "FastCredit"
+    Cuando intenta cargar un archivo ".exe" de "3.5MB"
+    Entonces el sistema debe bloquear la carga inmediatamente</pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5: AI Production -->
+                <div class="tab-pane" id="tab-prod">
+                    <div class="grid-2">
+                        <div class="card">
+                            <h3 class="card-title">AI Production (Codificación & Auto-Doc)</h3>
+                            <p class="card-description">La IA codifica la lógica de negocio y las pruebas locales unitarias (TDD) y funcionales (BDD) de forma concurrente, al tiempo que genera la auto-documentación como código (DaC) de diagramas e interfaces en OpenAPI.</p>
+                            <div style="display: flex; flex-direction: column; gap: 16px;">
+                                <div>
+                                    <h4 style="font-size: 0.95rem; color: var(--color-primary); margin-bottom: 4px;">Ciclo Iterativo Local Tarea a Tarea</h4>
+                                    <p style="font-size: 0.85rem; color: var(--text-muted);">El desarrollador y el Node-Codegen-Agent (AG-01) corren localmente linters y Jest. Tras pasar con éxito las pruebas en local, se hace un push al repositorio central.</p>
+                                </div>
+                                <div>
+                                    <h4 style="font-size: 0.95rem; color: var(--color-primary); margin-bottom: 4px;">Auto-documentación (DaC)</h4>
+                                    <p style="font-size: 0.85rem; color: var(--text-muted);">Generación automática de OpenAPI `docs/swagger.yaml` a partir del análisis del controlador Express hecho por la IA.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="preview-container">
+                            <div class="preview-header">
+                                <div class="dots"><span></span><span></span><span></span></div>
+                                <span>src/services/pdfService.js</span>
+                            </div>
+                            <pre class="preview-body">const pdfParse = require('pdf-parse');
+
+/**
+ * Extrae el ingreso neto mensual desde la boleta de pago en formato PDF.
+ * @param {Buffer} pdfBuffer - Buffer del archivo cargado.
+ * @returns {Promise<number>} Ingreso neto extraído.
+ */
+async function extractNetIncome(pdfBuffer) {
+    const data = await pdfParse(pdfBuffer);
+    const text = data.text;
+    
+    // Regex robusto para buscar patrones de ingreso
+    const regex = /(?:[\$\sS\/\.]+)?\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{2})?)/;
+    const match = text.match(regex);
+    if (!match) {
+        throw new Error("No se pudo extraer el ingreso");
+    }
+    return parseFloat(match[1].replace(/,/g, ''));
+}
+
+module.exports = { extractNetIncome };</pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6: Validation & Governance -->
+                <div class="tab-pane" id="tab-val">
+                    <div class="grid-2">
+                        <!-- Left column: Pipeline and validation trigger -->
+                        <div style="display: flex; flex-direction: column; gap: 24px;">
+                            <div class="card" style="padding: 24px;">
+                                <h4 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 12px;">Paso 1: Auto-Check de Pipelines DevSecOps</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px;">Simula la ejecución del pipeline remoto de CI/CD para validar la calidad, las pruebas JUnit y el análisis SAST/SCA de la IA.</p>
+                                <button class="btn btn-primary" id="run-pipeline-btn">Ejecutar Pipeline CI/CD</button>
+                            </div>
+                            
+                            <div class="terminal">
+                                <div class="terminal-header">
+                                    <div class="terminal-title">
+                                        <div class="terminal-status-dot" id="terminal-status-dot"></div>
+                                        <span>Consola de Integración Continua (GitHub Actions)</span>
+                                    </div>
+                                </div>
+                                <div class="terminal-body" id="terminal-body">
+                                    Esperando ejecución del pipeline...
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right column: Checklist verification -->
+                        <div id="interactive-checklist-section" style="opacity: 0.5; pointer-events: none; transition: var(--transition);">
+                            <div class="card" style="padding: 24px;">
+                                <h4 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 12px;">Paso 2: Checklist de Validación y Firma (HITL)</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px;">El equipo humano audita las evidencias y otorga el visto bueno final (GO a Producción).</p>
+                                
+                                <div class="checklist-form">
+                                    <label class="checklist-item">
+                                        <input type="checkbox" id="chk-func">
+                                        <div class="checklist-label">
+                                            <span class="title">Validación Funcional (Escenarios Gherkin)</span>
+                                            <span class="desc">¿Cumple la lógica de negocio y las pruebas Cucumber?</span>
+                                        </div>
+                                    </label>
+                                    <label class="checklist-item">
+                                        <input type="checkbox" id="chk-dac">
+                                        <div class="checklist-label">
+                                            <span class="title">Consistencia DaC (Documentación)</span>
+                                            <span class="desc">¿Los diagramas Mermaid y Swagger reflejan el código?</span>
+                                        </div>
+                                    </label>
+                                    <label class="checklist-item">
+                                        <input type="checkbox" id="chk-sec">
+                                        <div class="checklist-label">
+                                            <span class="title">Verificación de Guardrails (Seguridad)</span>
+                                            <span class="desc">¿El reporte SAST/SCA y licencias están en verde?</span>
+                                        </div>
+                                    </label>
+                                    
+                                    <div class="signature-section">
+                                        <label for="signature-input" style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted);">FIRMA DIGITAL REVISOR (Escribir Nombre)</label>
+                                        <input type="text" id="signature-input" class="signature-input" placeholder="Ej. Sofia Valenzuela">
+                                    </div>
+                                    
+                                    <button class="btn btn-primary" id="approve-btn" disabled>Aprobar y Firmar Cierre</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Success Overlay inside Card -->
+                    <div class="success-overlay" id="success-overlay">
+                        <div class="success-icon">✓</div>
+                        <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--color-success);">¡Incremento Aprobado!</h3>
+                        <p style="color: var(--text-muted); text-align: center; max-width: 400px; font-size: 0.95rem;">La firma de <strong id="signature-output" style="color: var(--text-main);"></strong> ha sido estampada con éxito en el Checklist de Validación.</p>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">La SDU-FAST-001 ha completado el ciclo metodológico y está lista para producción.</p>
+                        <button class="btn btn-primary" id="close-overlay-btn" style="margin-top: 12px; background: var(--bg-card); color: var(--text-main); border: 1px solid var(--border-color); box-shadow: none;">Volver a Empezar</button>
+                    </div>
+                </div>
+
+                <!-- Step 7: Traceability & Memory -->
+                <div class="tab-pane" id="tab-trace">
+                    <div class="card">
+                        <h3 class="card-title">Traceability & Operational Memory (Analítica)</h3>
+                        <p class="card-description">La auditoría analítica del proyecto se consolida en el <strong>Trace Package</strong>. Almacena la bitácora inmutable de logs de ejecución y analiza las métricas de eficiencia del binomio Humano-IA.</p>
+                        
+                        <div class="metrics-container">
+                            <div class="metric-card">
+                                <span class="metric-title">Cobertura de Código</span>
+                                <div class="metric-value">92<span>%</span></div>
+                                <span class="metric-footer">Objetivo mínimo: 90%</span>
+                            </div>
+                            <div class="metric-card">
+                                <span class="metric-title">Iteraciones Promedio</span>
+                                <div class="metric-value">3.8<span>ciclos</span></div>
+                                <span class="metric-footer">Óptimo: 3 a 5 ciclos</span>
+                            </div>
+                            <div class="metric-card">
+                                <span class="metric-title">Costo de Tokens</span>
+                                <div class="metric-value">1.2<span>M</span></div>
+                                <span class="metric-footer">Equivalente a $3.76 USD</span>
+                            </div>
+                            <div class="metric-card">
+                                <span class="metric-title">Autonomía Técnica IA</span>
+                                <div class="metric-value">84<span>%</span></div>
+                                <span class="metric-footer">15.5h de IA vs 3h humanos</span>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border-color);">
+                            <h4 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 12px; color: var(--text-main);">Propuestas de Optimización para la Constitución</h4>
+                            <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; color: var(--text-muted);">
+                                <li>• <strong>Mejora de Prompts:</strong> El Node-Codegen-Agent falló al leer PDFs tipo imagen escaneados. Se propone inyectar un servicio de OCR previo en el Contexto de la Constitución.</li>
+                                <li>• <strong>Skills Reutilizables:</strong> Se empaqueta y comparte el módulo `PDFExtractor` en el Marketplace como un asset reutilizable de análisis de boletas bancarias corporativas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
